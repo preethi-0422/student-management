@@ -1,0 +1,36 @@
+<div class="list-wrapper">
+  <div class="list-card">
+    <h1>Student List</h1>
+    <p class="subtitle">All students added to the system</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Roll No</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Class</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let student of students; let i = index">
+          <td>{{ student.name }}</td>
+          <td>{{ student.roll }}</td>
+          <td>{{ student.email }}</td>
+          <td>{{ student.contact }}</td>
+          <td>{{ student.studentClass }}</td>
+          <td>
+            <button (click)="editStudent(student.id)">Edit</button>
+            <button class="delete" (click)="deleteStudent(i)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="switch">
+      <a routerLink="/dashboard">Back to Dashboard</a>
+    </div>
+  </div>
+</div>

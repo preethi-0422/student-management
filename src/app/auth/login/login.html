@@ -1,0 +1,37 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Login to continue</p>
+
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+
+      <input
+        type="text"
+        name="username"
+        placeholder="Username"
+        [(ngModel)]="username"
+        required
+      />
+
+      <input
+        type="password"
+        name="password"
+        placeholder="Password"
+        [(ngModel)]="password"
+        required
+      />
+
+      <button type="submit">Login</button>
+
+      <p class="error" *ngIf="error">
+        Invalid username or password
+      </p>
+
+    </form>
+
+    <div class="switch">
+      Don't have an account?
+      <a routerLink="/register">Create Account</a>
+    </div>
+  </div>
+</div>

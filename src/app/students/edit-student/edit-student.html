@@ -1,0 +1,53 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h1>Edit Student</h1>
+    <p class="subtitle">Update the student details below</p>
+
+    <form (ngSubmit)="onUpdateStudent()" #editForm="ngForm">
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Student Name"
+        [(ngModel)]="name"
+        required
+      />
+
+      <input
+        type="text"
+        name="roll"
+        placeholder="Roll Number"
+        [(ngModel)]="roll"
+        required
+      />
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Email Address"
+        [(ngModel)]="email"
+        required
+      />
+
+      <input
+        type="text"
+        name="contact"
+        placeholder="Contact Number"
+        [(ngModel)]="contact"
+      />
+
+      <input
+        type="text"
+        name="studentClass"
+        placeholder="Class / Section"
+        [(ngModel)]="studentClass"
+      />
+
+      <button type="submit">Update Student</button>
+    </form>
+
+    <div class="switch">
+      <a routerLink="/student-list">Back to Student List</a>
+    </div>
+  </div>
+</div>

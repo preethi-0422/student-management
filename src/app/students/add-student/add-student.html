@@ -1,0 +1,53 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h1>Add New Student</h1>
+    <p class="subtitle">Fill in the student details</p>
+
+    <form (ngSubmit)="onAddStudent()" #studentForm="ngForm">
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Student Name"
+        [(ngModel)]="name"
+        required
+      />
+
+      <input
+        type="text"
+        name="roll"
+        placeholder="Roll Number"
+        [(ngModel)]="roll"
+        required
+      />
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Email Address"
+        [(ngModel)]="email"
+        required
+      />
+
+      <input
+        type="text"
+        name="contact"
+        placeholder="Contact Number"
+        [(ngModel)]="contact"
+      />
+
+      <input
+        type="text"
+        name="studentClass"
+        placeholder="Class / Section"
+        [(ngModel)]="studentClass"
+      />
+
+      <button type="submit">Add Student</button>
+    </form>
+
+    <div class="switch">
+      <a routerLink="/dashboard">Back to Dashboard</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<div class="dashboard-wrapper">
+  <div class="dashboard-header">
+    <h1>Welcome, {{ username }}</h1>
+    <button (click)="logout()">Logout</button>
+  </div>
+
+  <div class="stats-cards">
+    <div class="card">
+      <h2>Students</h2>
+      <p>{{ totalStudents }}</p>
+      <button routerLink="/add-student">Add Student</button>
+      <br/><br/>
+      <button routerLink="/student-list">View Students</button>
+    </div>
+  </div>
+</div>
